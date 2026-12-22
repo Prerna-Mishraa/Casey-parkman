@@ -650,7 +650,70 @@ button:focus-visible {
 /* CONTACT PAGE */
 
 .contact-page {
-    max-width: 850px;
+    max-width: 1120px;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contact-details {
+    padding: 34px;
+}
+
+.contact-details .eyebrow {
+    color: var(--bright);
+    margin: 0 0 8px;
+}
+
+.contact-details h2 {
+    margin: 0 0 24px;
+}
+
+.contact-item {
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .14);
+}
+
+.contact-item:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.contact-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--bright);
+    margin-bottom: 6px;
+}
+
+.contact-details address {
+    font-style: normal;
+}
+
+.contact-details a {
+    color: #e2e8f0;
+    text-decoration: none;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    transition: color 0.2s;
+}
+
+.contact-details a:hover {
+    color: var(--bright);
+    text-decoration: underline;
+}
+
+.contact-details a:focus-visible,
+.footer-contact-link:focus-visible {
+    outline: 3px solid var(--bright);
+    outline-offset: 3px;
 }
 
 .contact-form {
@@ -689,6 +752,170 @@ button:focus-visible {
     padding: 25px;
     color: #215b32;
     border-radius: 5px;
+}
+
+/* LEGAL PAGES */
+
+.legal-page {
+    max-width: 960px;
+}
+
+.legal-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 32px;
+    padding: 16px 22px;
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--navy);
+    border-radius: 4px;
+    font-size: 14px;
+    color: var(--slate);
+    margin-bottom: 20px;
+}
+
+.legal-meta strong {
+    color: var(--navy);
+}
+
+.legal-notice {
+    padding: 14px 20px;
+    background: #f8f5f0;
+    border: 1px solid #dfc58f;
+    border-radius: 4px;
+    font-size: 13px;
+    color: var(--midnight);
+    margin: 0 0 36px;
+}
+
+.legal-body {
+    margin-bottom: 44px;
+}
+
+.legal-section {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.legal-section:last-child {
+    border-bottom: 0;
+}
+
+.legal-section h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    font-size: 21px;
+    line-height: 1.35;
+    color: var(--navy);
+    margin: 0 0 12px;
+}
+
+.legal-num {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .12em;
+    color: var(--navy);
+    background: var(--ivory);
+    border: 1px solid #dfc58f;
+    border-radius: 4px;
+    padding: 2px 8px;
+    flex-shrink: 0;
+}
+
+.legal-section p,
+.legal-section li {
+    color: #334155;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.legal-section p {
+    margin: 0 0 12px;
+}
+
+.legal-section p:last-child {
+    margin-bottom: 0;
+}
+
+.legal-section ul {
+    margin: 8px 0 14px;
+    padding-left: 22px;
+}
+
+.legal-section li {
+    margin: 6px 0;
+}
+
+.inline-link {
+    color: var(--navy);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.inline-link:hover {
+    color: #a36d17;
+}
+
+.legal-contact-card {
+    padding: 34px;
+    margin-bottom: 30px;
+}
+
+.legal-contact-card .eyebrow {
+    color: var(--bright);
+    margin: 0 0 8px;
+}
+
+.legal-contact-card h2 {
+    margin: 0 0 10px;
+}
+
+.legal-contact-card > p:not(.eyebrow) {
+    color: #d1d9e5;
+    margin: 0 0 22px;
+    max-width: 620px;
+}
+
+.legal-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.legal-contact-grid .contact-item {
+    border-bottom: 0;
+    padding: 12px 0 0;
+    border-top: 1px solid rgba(255, 255, 255, .14);
+}
+
+.legal-contact-grid address {
+    font-style: normal;
+}
+
+.legal-contact-grid a {
+    color: #e2e8f0;
+    text-decoration: none;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    transition: color 0.2s;
+}
+
+.legal-contact-grid a:hover {
+    color: var(--bright);
+    text-decoration: underline;
+}
+
+.legal-contact-grid a:focus-visible,
+.footer-nav-link:focus-visible,
+.inline-link:focus-visible {
+    outline: 3px solid var(--bright);
+    outline-offset: 3px;
+}
+
+.legal-actions {
+    margin-top: 10px;
 }
 
 /* ETHOS PAGE */
@@ -735,7 +962,7 @@ button:focus-visible {
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 1.1fr 0.85fr 0.8fr 0.7fr;
+    grid-template-columns: 1.1fr 0.9fr 1fr 0.65fr;
     gap: 35px;
     align-items: start;
 }
@@ -746,11 +973,25 @@ button:focus-visible {
     color: #ffffff;
 }
 
-.footer-grid p {
+.footer-grid p,
+.footer-address {
     font-size: 14px;
+    font-style: normal;
     line-height: 1.7;
     color: #d1d9e5;
-    margin-bottom: 12px;
+    margin: 0 0 12px;
+}
+
+.footer-contact-link {
+    color: #d1d9e5;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.2s;
+}
+
+.footer-contact-link:hover {
+    color: var(--bright);
+    text-decoration: underline;
 }
 
 .footer-link {
@@ -779,6 +1020,23 @@ button:focus-visible {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+}
+
+.footer-nav-link {
+    background: none;
+    border: 0;
+    padding: 0;
+    margin: 0 0 12px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #d1d9e5;
+    text-align: left;
+    transition: color 0.2s;
+}
+
+.footer-nav-link:hover {
+    color: var(--bright);
+    text-decoration: underline;
 }
 
 /* Responsive design */
@@ -884,7 +1142,9 @@ button:focus-visible {
     }
 
     .operations,
-    .inner-grid {
+    .inner-grid,
+    .contact-layout,
+    .legal-contact-grid {
         grid-template-columns: 1fr;
     }
 

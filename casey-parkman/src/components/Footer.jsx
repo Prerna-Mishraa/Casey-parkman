@@ -34,13 +34,51 @@ export default function Footer({go}) {
 
                 <div>
                     <h4>Contact</h4>
-                    <p>info@pfin-foundation.com</p>
-                    <p>Phone Number:978-555-0000</p>
+                    <p>
+                        <a
+                            className="footer-contact-link"
+                            href="mailto:info@pfin-foundation.com"
+                        >
+                            info@pfin-foundation.com
+                        </a>
+                    </p>
+                    <p>
+                        <a
+                            className="footer-contact-link"
+                            href="tel:+13073162524"
+                        >
+                            307-316-2524
+                        </a>
+                    </p>
+                    <address className="footer-address">
+                        <a
+                            className="footer-contact-link"
+                            href="https://www.google.com/maps/search/?api=1&query=2232+Dell+Range+Blvd+Ste+303-1008+Cheyenne%2C+WY+82009"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            2232 Dell Range Blvd Ste 303-1008
+                            <br />
+                            Cheyenne, WY 82009
+                        </a>
+                    </address>
                 </div>
-                <div>
+                <div className="footer-legal">
                     <h4>Legal Services</h4>
-                    <p>Terms and Conditions</p>
-                    <p>Privacy Policy</p>
+                    <button
+                        type="button"
+                        className="footer-nav-link"
+                        onClick={() => go('terms')}
+                    >
+                        Terms and Conditions
+                    </button>
+                    <button
+                        type="button"
+                        className="footer-nav-link"
+                        onClick={() => go('privacy')}
+                    >
+                        Privacy Policy
+                    </button>
                 </div>
 
             </div>
